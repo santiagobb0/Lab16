@@ -1,0 +1,56 @@
+body {
+  font-family: Arial;
+  margin: 20px;
+  background-color:rgb(176, 254, 98);
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+.btn {
+  padding: 6px 12px;
+  margin-top: 6px;
+  cursor: pointer;
+}
+
+.btn-danger {
+  background: red;
+  color: white;
+}
+
+.oscuro {
+  background: #111;
+  color: white;
+}
+
+#cuadro {
+  width: 80px;
+  height: 80px;
+  background: #56a;
+  border-radius: 6px;
+  transition: transform 1s;
+}
+
+.mover {
+  transform: translateX(200px);
+}
+
+.mensaje-error {
+  color: red;
+}
+
+.success {
+  color: green;
+}
+
+table {
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table th,
+table td {
+  border: 1px solid black;
+  padding: 6px;
+}

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lsboratorio 16</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Manejo de DOM</h1>
+
+  <section id="ej3">
+    <h2>3. Cambiar contenido dinámicamente</h2>
+    <p id="parrafo3">Texto original</p>
+    <button id="btn3" class="btn">Cambiar texto</button>
+  </section>
+
+  <section id="ej4">
+    <h2>4. Alternar texto (toggle)</h2>
+    <p id="parrafo4">Texto original</p>
+    <button id="btn4" class="btn">Alternar texto</button>
+  </section>
+
+  <section id="ej5">
+    <h2>5. Modo oscuro</h2>
+    <button id="btn5" class="btn">Activar/Desactivar modo oscuro</button>
+  </section>
+
+  <section id="ej6">
+    <h2>6. Contador interactivo</h2>
+    <button id="menos" class="btn">−</button>
+    <span id="valor">0</span>
+    <button id="mas" class="btn">+</button>
+    <div id="msg6"></div>
+  </section>
+
+  <section id="ej7">
+    <h2>7. Agregar y eliminar elementos de una lista</h2>
+    <input id="input7" placeholder="Texto para añadir" />
+    <button id="add7" class="btn">Añadir</button>
+    <button id="del7" class="btn btn-danger">Borrar último</button>
+    <ul id="lista7"></ul>
+  </section>
+
+  <section id="ej8">
+    <h2>8. Validar formulario</h2>
+    <form id="form8" novalidate>
+      <label>Nombre: <input id="nombre8" /></label>
+      <div id="err-nombre8"></div>
+      <label>Correo: <input id="correo8" type="email" /></label>
+      <div id="err-correo8"></div>
+      <button class="btn" type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <section id="ej9">
+    <h2>9. Galería con miniaturas</h2>
+    <img id="imgGrande" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXaYuNb7zfjldPlcSzgaxrrdLFv-GPyGMcsQ&s">
+    <div id="mini9">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlcUS84HnJEK6nyS19hVFqSO_umqydbHgDMg&s" data-grande="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlcUS84HnJEK6nyS19hVFqSO_umqydbHgDMg&s">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7mtTzfBpNwyTaNz-YxLHHjNA0uF3qGuSmXA&s" data-grande="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7mtTzfBpNwyTaNz-YxLHHjNA0uF3qGuSmXA&s">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOlnhu_YL61FU_GVf9KSVwuUz1Yzqa_utfng&s" data-grande="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOlnhu_YL61FU_GVf9KSVwuUz1Yzqa_utfng&s">
+    </div>
+  </section>
+
+  <section id="ej10">
+    <h2>10. Tabla dinámica</h2>
+    <button id="btn10" class="btn">Generar tabla</button>
+    <div id="tabla10"></div>
+  </section>
+
+  <section id="ej11">
+    <h2>11. Delegación de eventos</h2>
+    <ul id="ul11">
+      <li>Elemento 1</li>
+      <li>Elemento 2</li>
+      <li>Elemento 3</li>
+    </ul>
+  </section>
+
+  <section id="ej12">
+    <h2>12. Animación</h2>
+    <div id="cuadro"></div>
+    <button id="animar12" class="btn">Mover</button>
+    <button id="reset12" class="btn">Reiniciar</button>
+  </section>
+
+  <section id="ej13">
+    <h2>13. CRUD Usuarios</h2>
+    <form id="form13">
+      <input id="u-nombre" placeholder="Nombre" required />
+      <input id="u-edad" placeholder="Edad" type="number" required />
+      <button class="btn" type="submit">Añadir</button>
+    </form>
+    <div id="users-msg"></div>
+    <table id="tabla13">
+      <thead><tr><th>Nombre</th><th>Edad</th><th>Acciones</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section id="ej14">
+    <h2>14. Object → JSON</h2>
+    <button id="btn14" class="btn">Mostrar JSON</button>
+  </section>
+
+  <section id="ej15">
+    <h2>15. JSON → Objeto</h2>
+    <p id="p15"></p>
+    <button id="btn15" class="btn">Parsear</button>
+  </section>
+
+  <section id="ej16">
+    <h2>16. Array productos → JSON</h2>
+    <button id="btn16" class="btn">Generar lista</button>
+    <ul id="ul16"></ul>
+  </section>
+
+  <section id="ej17">
+    <h2>17. localStorage JSON</h2>
+    <input id="name17" placeholder="Nombre" />
+    <input id="email17" placeholder="Correo" />
+    <input id="role17" placeholder="Rol" />
+    <button id="save17" class="btn">Guardar</button>
+    <button id="load17" class="btn">Cargar</button>
+    <pre id="out17"></pre>
+  </section>
+
+  <section id="ej18">
+    <h2>18. Tabla de libros</h2>
+    <button id="btn18" class="btn">Generar tabla</button>
+    <div id="tabla18"></div>
+  </section>
+
+  <section id="ej19">
+    <h2>19. Editar JSON</h2>
+    <button id="btn19" class="btn">Modificar</button>
+    <pre id="out19"></pre>
+  </section>
+
+  <section id="ej20">
+    <h2>20. Input → JSON</h2>
+    <input id="nombre20" placeholder="Tu nombre" />
+    <button id="btn20" class="btn">Guardar</button>
+  </section>
+
+  <section id="ej21">
+    <h2>21. Lista de tareas JSON</h2>
+    <button id="btn21" class="btn">Mostrar tareas</button>
+    <ul id="ul21"></ul>
+  </section>
+
+  <section id="ej22">
+    <h2>22. Perfil persistente</h2>
+    <form id="form22">
+      <input id="p-nombre" placeholder="Nombre" required />
+      <input id="p-edad" placeholder="Edad" type="number" required />
+      <input id="p-pais" placeholder="País" required />
+      <button class="btn" type="submit">Guardar</button>
+    </form>
+    <div id="perfil22"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
